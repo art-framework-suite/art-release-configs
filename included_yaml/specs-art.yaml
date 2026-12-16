@@ -6,7 +6,7 @@ definitions:
   - canvas-root-io %build_compiler
   - cetlib %build_compiler
   - cetlib-except %build_compiler
-  - cetmodules %build_compiler
+  - cetmodules
   - critic %build_compiler
   - fhicl-cpp %build_compiler
   - gallery %build_compiler
